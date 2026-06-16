@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Krisha — Профиль</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="topbar">
+        <div class="topbar-inner">
+            <a class="logo" href="ads.html">Krisha</a>
+            <nav class="menu" id="nav"></nav>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="profile-head">
+            <img id="avatar" class="avatar" src="" alt="Аватар">
+            <div class="profile-info">
+                <h2 id="fullName">—</h2>
+                <p id="username">—</p>
+                <p id="phone">—</p>
+                <form id="avatarForm" class="avatar-form">
+                    <input type="file" id="avatarFile" name="avatar" accept="image/jpeg,image/png" required>
+                    <button type="submit" class="btn btn-sm">Обновить фото</button>
+                </form>
+                <div id="avatarMsg" class="msg"></div>
+            </div>
+        </div>
+
+        <h2 class="section-title">Мои объявления</h2>
+        <div id="myAds"></div>
+
+        <h2 class="section-title">Избранное</h2>
+        <div id="favorites"></div>
+    </div>
+
+    <script src="js/common.js"></script>
+    <script src="js/profile.js"></script>
+</body>
+</html>

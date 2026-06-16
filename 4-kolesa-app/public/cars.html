@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Kolesa — Объявления</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="topbar">
+        <div class="topbar-inner">
+            <a class="logo" href="cars.html">Kolesa</a>
+            <nav class="menu" id="nav"></nav>
+        </div>
+    </header>
+
+    <div class="container">
+        <h1 class="page-title">Объявления о продаже авто</h1>
+
+        <div class="filters">
+            <div class="field">
+                <label>Марка</label>
+                <select id="filterBrand">
+                    <option value="">Все марки</option>
+                </select>
+            </div>
+            <div class="field">
+                <label>Год от</label>
+                <input type="number" id="yearFrom" class="year-input" placeholder="2010">
+            </div>
+            <div class="field">
+                <label>Год до</label>
+                <input type="number" id="yearTo" class="year-input" placeholder="2024">
+            </div>
+            <div class="field">
+                <label>Сортировка по цене</label>
+                <select id="sortPrice">
+                    <option value="">Без сортировки</option>
+                    <option value="price_asc">Сначала дешёвые</option>
+                    <option value="price_desc">Сначала дорогие</option>
+                </select>
+            </div>
+        </div>
+
+        <div id="carsGrid" class="cars-grid"></div>
+    </div>
+
+    <script src="js/cars.js"></script>
+</body>
+</html>

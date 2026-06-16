@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>CinemaApp — Афиша</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="topbar">
+        <div class="topbar-inner">
+            <a class="logo" href="movies.html">🎬 CinemaApp</a>
+            <nav class="menu" id="nav"></nav>
+        </div>
+    </header>
+
+    <div class="container">
+        <h1 class="page-title">Афиша фильмов</h1>
+
+        <div class="filters">
+            <div class="field">
+                <label>Жанр</label>
+                <select id="filterGenre">
+                    <option value="">Все жанры</option>
+                    <option value="1">Боевик</option>
+                    <option value="2">Комедия</option>
+                    <option value="3">Драма</option>
+                </select>
+            </div>
+            <div class="field">
+                <label>Возрастной рейтинг</label>
+                <select id="filterAge">
+                    <option value="">Любой</option>
+                    <option value="6">6+</option>
+                    <option value="12">12+</option>
+                    <option value="16">16+</option>
+                    <option value="18">18+</option>
+                </select>
+            </div>
+            <div class="field">
+                <label>Сортировка по цене</label>
+                <select id="sortPrice">
+                    <option value="">Без сортировки</option>
+                    <option value="price_asc">Сначала дешёвые</option>
+                    <option value="price_desc">Сначала дорогие</option>
+                </select>
+            </div>
+        </div>
+
+        <div id="moviesGrid" class="movies-grid"></div>
+    </div>
+
+    <script src="js/movies.js"></script>
+</body>
+</html>

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>HeadHunter mini — Вакансии</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="topbar">
+        <div class="topbar-inner">
+            <a class="logo" href="vacancies.html">HeadHunter mini</a>
+            <nav class="menu" id="nav"></nav>
+        </div>
+    </header>
+
+    <div class="container">
+        <h1 class="page-title">Вакансии</h1>
+
+        <div class="filters">
+            <div class="field">
+                <label>Категория</label>
+                <select id="filterCategory">
+                    <option value="">Все категории</option>
+                    <option value="1">IT</option>
+                    <option value="2">Продажи</option>
+                    <option value="3">Маркетинг</option>
+                </select>
+            </div>
+            <div class="field">
+                <label>Опыт работы</label>
+                <select id="filterExp">
+                    <option value="">Любой</option>
+                    <option value="0">Без опыта</option>
+                    <option value="1">От 1 года</option>
+                    <option value="3">От 3 лет</option>
+                    <option value="5">От 5 лет</option>
+                </select>
+            </div>
+            <div class="field">
+                <label>Сортировка по зарплате</label>
+                <select id="sortSalary">
+                    <option value="">Без сортировки</option>
+                    <option value="salary_asc">По возрастанию</option>
+                    <option value="salary_desc">По убыванию</option>
+                </select>
+            </div>
+        </div>
+
+        <div id="vacanciesList" class="vacancies-list"></div>
+    </div>
+
+    <script src="js/vacancies.js"></script>
+</body>
+</html>

@@ -1,0 +1,104 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #eef1f6;
+    color: #1d2433;
+    line-height: 1.5;
+}
+a { text-decoration: none; color: inherit; }
+
+.topbar { background: #d6001c; color: #fff; box-shadow: 0 2px 6px rgba(0,0,0,.2); }
+.topbar-inner {
+    max-width: 1080px; margin: 0 auto;
+    display: flex; align-items: center; justify-content: space-between; padding: 14px 20px;
+}
+.logo { font-size: 22px; font-weight: bold; }
+.menu a { margin-left: 20px; font-size: 15px; opacity: .92; }
+.menu a:hover { opacity: 1; text-decoration: underline; }
+
+.container { max-width: 1080px; margin: 30px auto; padding: 0 20px; }
+h1.page-title { margin-bottom: 20px; font-size: 26px; }
+
+.auth-page { display: flex; justify-content: center; margin-top: 50px; }
+.auth-card {
+    background: #fff; padding: 30px; border-radius: 10px;
+    box-shadow: 0 4px 14px rgba(0,0,0,.1); width: 360px;
+}
+.auth-card h1 { margin-bottom: 20px; font-size: 22px; text-align: center; }
+label { display: block; margin: 12px 0 4px; font-size: 14px; font-weight: bold; }
+input, select, textarea {
+    width: 100%; padding: 10px; border: 1px solid #c4cbd8;
+    border-radius: 6px; font-size: 14px; font-family: inherit;
+}
+input:focus, select:focus, textarea:focus { outline: none; border-color: #d6001c; }
+
+.primary-btn {
+    width: 100%; margin-top: 18px; padding: 11px;
+    background: #d6001c; color: #fff; border: none; border-radius: 6px;
+    font-size: 15px; font-weight: bold; cursor: pointer;
+}
+.primary-btn:hover { background: #b00017; }
+.small-text { margin-top: 14px; text-align: center; font-size: 13px; }
+.small-text a { color: #d6001c; }
+
+.msg { margin-top: 12px; padding: 10px; border-radius: 6px; font-size: 14px; display: none; }
+.msg.error { background: #fde2e1; color: #b3261e; display: block; }
+.msg.success { background: #e3f5e8; color: #1e7d3c; display: block; }
+
+.filters {
+    background: #fff; padding: 18px; border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,.06);
+    display: flex; flex-wrap: wrap; gap: 16px; align-items: flex-end; margin-bottom: 24px;
+}
+.filters .field { display: flex; flex-direction: column; }
+.filters label { margin: 0 0 4px; }
+.filters select { width: 200px; }
+
+.vacancies-list { display: flex; flex-direction: column; gap: 16px; }
+.vacancy-card {
+    background: #fff; border-radius: 10px; padding: 20px;
+    box-shadow: 0 2px 10px rgba(0,0,0,.07); display: flex; gap: 18px;
+}
+.vacancy-card img {
+    width: 70px; height: 70px; object-fit: cover; border-radius: 8px;
+    border: 1px solid #e3e7ef; flex-shrink: 0;
+}
+.vacancy-body { flex: 1; }
+.vacancy-title { font-size: 19px; font-weight: bold; margin-bottom: 6px; }
+.salary { font-size: 18px; font-weight: bold; color: #1e7d3c; margin-bottom: 8px; }
+.badge {
+    display: inline-block; font-size: 12px; padding: 3px 9px; border-radius: 20px;
+    background: #eef1f6; color: #45506b; margin-right: 6px;
+}
+.vacancy-desc { font-size: 14px; color: #5a6477; margin: 10px 0; }
+
+.apply-form { margin-top: 10px; border-top: 1px solid #eef1f6; padding-top: 12px; }
+.apply-form textarea { resize: vertical; min-height: 64px; }
+.apply-form button { width: auto; padding: 9px 18px; margin-top: 8px; }
+
+.profile-head {
+    background: #fff; border-radius: 10px; padding: 24px;
+    box-shadow: 0 2px 10px rgba(0,0,0,.07); margin-bottom: 26px;
+}
+.profile-head h2 { margin-bottom: 6px; }
+.profile-head p { color: #5a6477; font-size: 14px; }
+
+.application-item {
+    background: #fff; border-radius: 10px; padding: 18px;
+    box-shadow: 0 2px 8px rgba(0,0,0,.06); display: flex; gap: 16px; align-items: flex-start;
+    margin-bottom: 14px;
+}
+.application-item img { width: 56px; height: 56px; object-fit: cover; border-radius: 8px; }
+.application-item .a-info { flex: 1; font-size: 14px; }
+.application-item .a-info b { font-size: 15px; }
+.cover { color: #5a6477; font-style: italic; margin-top: 6px; }
+.status { font-size: 12px; padding: 4px 10px; border-radius: 20px; font-weight: bold; white-space: nowrap; }
+.status.active { background: #e3f5e8; color: #1e7d3c; }
+.status.withdrawn { background: #fde2e1; color: #b3261e; }
+.withdraw-btn {
+    padding: 8px 14px; background: #d6001c; color: #fff;
+    border: none; border-radius: 6px; cursor: pointer; font-size: 13px; white-space: nowrap;
+}
+.withdraw-btn:hover { background: #b00017; }
+.empty { text-align: center; color: #5a6477; padding: 40px; }

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>CinemaApp — Профиль</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="topbar">
+        <div class="topbar-inner">
+            <a class="logo" href="movies.html">🎬 CinemaApp</a>
+            <nav class="menu" id="nav"></nav>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="profile-head">
+            <img id="avatar" class="avatar" src="" alt="Аватар">
+            <div class="profile-info">
+                <h2 id="fullName">—</h2>
+                <p id="username">—</p>
+                <form id="avatarForm" class="avatar-form">
+                    <input type="file" id="avatarFile" name="avatar" accept="image/jpeg,image/png" required>
+                    <button type="submit">Обновить фото</button>
+                </form>
+                <div id="avatarMsg" class="msg"></div>
+            </div>
+        </div>
+
+        <h1 class="page-title">Мои билеты</h1>
+        <div id="tickets"></div>
+    </div>
+
+    <script src="js/profile.js"></script>
+</body>
+</html>

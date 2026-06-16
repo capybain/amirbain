@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Kolesa — Вход</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="topbar">
+        <div class="topbar-inner">
+            <a class="logo" href="cars.html">Kolesa</a>
+            <nav class="menu">
+                <a href="cars.html">Объявления</a>
+                <a href="register.html">Регистрация</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="auth-page">
+        <form id="loginForm" class="auth-card">
+            <h1>Вход в аккаунт</h1>
+            <label>Логин</label>
+            <input type="text" id="username" placeholder="Ваш логин" required>
+            <label>Пароль</label>
+            <input type="password" id="password" placeholder="••••••••" required>
+            <button type="submit" class="primary-btn">Войти</button>
+            <div id="msg" class="msg"></div>
+            <p class="small-text">Нет аккаунта? <a href="register.html">Зарегистрироваться</a></p>
+        </form>
+    </main>
+
+    <script src="js/login.js"></script>
+</body>
+</html>

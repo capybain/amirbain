@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>HotelApp — Регистрация</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="topbar">
+        <div class="topbar-inner">
+            <a class="logo" href="rooms.html">HotelApp</a>
+            <nav class="menu">
+                <a href="rooms.html">Номера</a>
+                <a href="login.html">Войти</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="auth-page">
+        <form id="registerForm" class="auth-card">
+            <h1>Регистрация</h1>
+
+            <label>ФИО</label>
+            <input type="text" id="full_name" placeholder="Иванов Иван" required>
+
+            <label>Логин</label>
+            <input type="text" id="username" placeholder="Ваш логин" required>
+
+            <label>Пароль</label>
+            <input type="password" id="password" placeholder="••••••••" required>
+
+            <button type="submit" class="primary-btn">Зарегистрироваться</button>
+            <div id="msg" class="msg"></div>
+
+            <p class="small-text">Уже есть аккаунт? <a href="login.html">Войти</a></p>
+        </form>
+    </main>
+
+    <script src="js/register.js"></script>
+</body>
+</html>

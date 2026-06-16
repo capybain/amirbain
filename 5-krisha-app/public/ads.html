@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Krisha — Объявления</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="topbar">
+        <div class="topbar-inner">
+            <a class="logo" href="ads.html">Krisha</a>
+            <nav class="menu" id="nav"></nav>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="page-head">
+            <h1 class="page-title">Объявления о недвижимости</h1>
+            <button class="btn btn-orange" id="openModalBtn">+ Подать объявление</button>
+        </div>
+
+        <div class="filters">
+            <div class="field">
+                <label>Поиск по заголовку</label>
+                <input type="text" id="search" class="search-input" placeholder="Например: квартира">
+            </div>
+            <div class="field">
+                <label>Город</label>
+                <select id="filterCity"><option value="">Все города</option></select>
+            </div>
+            <div class="field">
+                <label>Категория</label>
+                <select id="filterCategory"><option value="">Все категории</option></select>
+            </div>
+            <div class="field">
+                <label>Комнаты</label>
+                <select id="filterRooms">
+                    <option value="">Все</option>
+                    <option value="0">Студия</option>
+                    <option value="1">1</option>
+                    <option value="2">2</option>
+                    <option value="3">3</option>
+                    <option value="4">4+</option>
+                </select>
+            </div>
+            <div class="field">
+                <label>Цена от</label>
+                <input type="number" id="priceFrom" class="price-input" placeholder="0">
+            </div>
+            <div class="field">
+                <label>Цена до</label>
+                <input type="number" id="priceTo" class="price-input" placeholder="∞">
+            </div>
+            <div class="field">
+                <label>Сортировка</label>
+                <select id="sort">
+                    <option value="">Новые сверху</option>
+                    <option value="price_asc">Цена ↑</option>
+                    <option value="price_desc">Цена ↓</option>
+                </select>
+            </div>
+        </div>
+
+        <div id="adsGrid" class="ads-grid"></div>
+    </div>
+
+    <div class="modal-overlay" id="modal">
+        <div class="modal">
+            <span class="close-x" id="closeModal">&times;</span>
+            <h2>Новое объявление</h2>
+            <form id="adForm">
+                <label>Категория</label>
+                <select id="category_id" required></select>
+                <label>Заголовок</label>
+                <input type="text" id="title" required>
+                <label>Описание</label>
+                <textarea id="description"></textarea>
+                <div class="row2">
+                    <div>
+                        <label>Цена (₸)</label>
+                        <input type="number" id="price" required>
+                    </div>
+                    <div>
+                        <label>Город</label>
+                        <input type="text" id="city" required>
+                    </div>
+                </div>
+                <div class="row2">
+                    <div>
+                        <label>Комнаты</label>
+                        <input type="number" id="rooms" value="0" min="0" required>
+                    </div>
+                    <div>
+                        <label>Площадь (м²)</label>
+                        <input type="number" id="area" step="0.1" required>
+                    </div>
+                </div>
+                <label>Фото (jpg/png, необязательно)</label>
+                <input type="file" id="image" accept="image/jpeg,image/png">
+                <button type="submit" class="primary-btn">Опубликовать</button>
+                <div id="adMsg" class="msg"></div>
+            </form>
+        </div>
+    </div>
+
+    <script src="js/common.js"></script>
+    <script src="js/ads.js"></script>
+</body>
+</html>

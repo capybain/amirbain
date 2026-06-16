@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Kolesa — Профиль</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="topbar">
+        <div class="topbar-inner">
+            <a class="logo" href="cars.html">Kolesa</a>
+            <nav class="menu" id="nav"></nav>
+        </div>
+    </header>
+
+    <div class="container">
+        <h1 class="page-title">Личный кабинет</h1>
+
+        <div class="profile-grid">
+
+            <div>
+                <div class="card profile-head">
+                    <img id="avatar" class="avatar" src="" alt="Аватар">
+                    <h2 id="fullName">—</h2>
+                    <p id="username">—</p>
+                    <p id="phone">—</p>
+                    <form id="avatarForm" class="avatar-form">
+                        <input type="file" id="avatarFile" name="avatar" accept="image/jpeg,image/png" required>
+                        <button type="submit">Обновить фото</button>
+                    </form>
+                    <div id="avatarMsg" class="msg"></div>
+                </div>
+
+                <div class="card add-form">
+                    <h3>Добавить объявление</h3>
+                    <form id="addForm">
+                        <label>Марка</label>
+                        <input type="text" id="brand" placeholder="Toyota" required>
+                        <label>Модель</label>
+                        <input type="text" id="model" placeholder="Camry" required>
+                        <label>Год выпуска</label>
+                        <input type="number" id="year" placeholder="2020" required>
+                        <label>Цена (₸)</label>
+                        <input type="number" id="price" placeholder="15000000" required>
+                        <label>Описание</label>
+                        <textarea id="description" placeholder="Состояние, комплектация..."></textarea>
+                        <button type="submit" class="primary-btn">Опубликовать</button>
+                        <div id="addMsg" class="msg"></div>
+                    </form>
+                </div>
+            </div>
+
+            <div class="card">
+                <h3>Мои объявления</h3>
+                <div id="myAds"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/profile.js"></script>
+</body>
+</html>
